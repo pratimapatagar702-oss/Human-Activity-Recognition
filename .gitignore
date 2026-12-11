@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+.ipynb_checkpoints/
+Combined_HAR_Dataset/
+Combined_HAR_Dataset_v2/
+Human Action Recognition/
+models_backup/
+
+models/*backup*
+models/har_combined_final.keras
+models/har_image_model.keras
+models/har_image_model_v2.keras
+models/har_roboflow_combined_*.keras
+models/har_roboflow_combined_*.json
+models/har_roboflow_combined_class_names.json
